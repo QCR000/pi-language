@@ -1,0 +1,9 @@
+// Simpler test without division
+try {
+    print("in try")
+    throw "test error"
+    print("after throw")
+} catch {
+    print("caught error")
+}
+print("after try-catch")

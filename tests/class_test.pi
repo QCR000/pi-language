@@ -1,0 +1,4 @@
+class Person {
+    def greet(self): return "Hello"
+}
+print(Person())

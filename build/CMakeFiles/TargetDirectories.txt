@@ -1,0 +1,9 @@
+/home/qiuran/project/compile/pi/build/CMakeFiles/token.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/ast.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/eval.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/eval_repl.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/compiler.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/vm.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/vm_repl.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/edit_cache.dir
+/home/qiuran/project/compile/pi/build/CMakeFiles/rebuild_cache.dir

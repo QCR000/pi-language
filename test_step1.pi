@@ -1,0 +1,5 @@
+class Dog(Animal):
+    def speak(self):
+        return "bark"
+
+let d = Dog()
